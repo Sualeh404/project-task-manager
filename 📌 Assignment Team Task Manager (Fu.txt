@@ -1,0 +1,33 @@
+📌 Assignment: Team Task Manager (Full-Stack)
+Build a web app where users can create projects, assign tasks, and track progress with role-based access (Admin/Member).
+
+🚀 Key Features
+Authentication (Signup/Login)
+Project & team management
+Task creation, assignment & status tracking
+Dashboard (tasks, status, overdue)
+⚙️ Requirements
+REST APIs + Database (SQL/NoSQL)
+Proper validations & relationships
+Role-based access control
+🌐 Deployment (Mandatory)
+Deploy using Railway
+(App must be live and fully functional for selection)
+
+📦 Submission
+Live URL
+GitHub repo
+README
+2–5 min demo video
+⏳ Timeline
+1–2 days (8–12 hours)
+
+Live Application URL
+*
+GitHub Repository Link
+*
+README file in .txt
+*
+Upload 1 supported file. Max 10 MB.
+Demo Video with explaination
+*
